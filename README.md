@@ -127,3 +127,49 @@ Microsoft Excel was used for:
 - Removing duplicates
 - Handling missing values
 - Creating PivotTables
+- Calculating loan KPIs
+- Analysing loan applications
+- Creating charts and summaries
+
+## 📊 9. Power BI Dashboard
+
+Power BI was used to create an interactive dashboard using:
+
+- KPI Cards
+- Bar Charts
+- Line Charts
+- Donut Charts
+- Tables
+- Slicers
+- DAX Measures
+
+The dashboard helps users understand loan performance through interactive visualizations.
+
+## 🔍 10. Key Learnings
+
+Through this project, I learned:
+
+- How to clean and prepare financial datasets.
+- How to write SQL queries for data analysis.
+- How to use Excel PivotTables for summarizing data.
+- How to create DAX measures in Power BI.
+- How to build interactive dashboards.
+- How to analyse loan applications and repayment performance.
+- How to present business insights using data visualization.
+
+## 👨‍💻 11. Author
+
+**Data Analyst Fresher**
+
+Skills:
+- SQL
+- Microsoft Excel
+- Power BI
+
+GitHub: https://github.com/apatil5277-bit/
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository and its files.
+
+**Thank you for visiting my Bank Loan Analysis Project!**
